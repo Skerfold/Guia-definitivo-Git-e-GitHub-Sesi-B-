@@ -8,7 +8,7 @@
     - git config --global user.name "UserName"
     - git config --global user.email "meu@email.com"
 
-// 3º Passo - Iniciar ney Versiomaneto dentro das pasta do projeto
+// 3º Passo - Iniciar new Versionamento dentro das pasta do projeto
     - git init ( comando deve ser executado dentro da pasta do projeto a ser versionado )
 
 // 4º Passo - Criar um repositório online ( GitHub ) 
